@@ -3,12 +3,12 @@ package no.skatteetaten.fastsetting.formueinntekt.forskudd.trekkrutine2027;
 public enum Tabelltype {
     VANLIG,
     STANDARDFRADRAG,
-    SJØ,
+    SJO,
     FINNMARK,
     SPESIAL;
 
     public boolean standardfradrag() {
-        return this == STANDARDFRADRAG || this == SJØ || this == FINNMARK;
+        return this == STANDARDFRADRAG || this == SJO || this == FINNMARK;
     }
 
     boolean tiltakssone() {
@@ -16,6 +16,6 @@ public enum Tabelltype {
     }
 
     boolean sjoemannsfradrag() {
-        return this == SJØ;
+        return this == SJO;
     }
 }

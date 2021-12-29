@@ -97,8 +97,8 @@ public enum Tabellnummer implements SkatteberegningInnstillinger {
     TABELL_6550(Tabelltype.FINNMARK, 0L, Trygdeavgiftsplikt.INGEN, MaanederTrekk.TREKKFRI_MAANEDSLOENN_OG_HALV_SKATT_MAANED),
     TABELL_6700(Tabelltype.FINNMARK, 0L, Trygdeavgiftsplikt.LAV, MaanederTrekk.TREKK_12_MAANEDER),
 
-    TABELL_0100(Tabelltype.SJØ, 0L, Trygdeavgiftsplikt.INGEN, MaanederTrekk.TREKK_12_MAANEDER),
-    TABELL_0101(Tabelltype.SJØ, 0L, Trygdeavgiftsplikt.NORMAL, MaanederTrekk.TREKK_12_MAANEDER),
+    TABELL_0100(Tabelltype.SJO, 0L, Trygdeavgiftsplikt.INGEN, MaanederTrekk.TREKK_12_MAANEDER),
+    TABELL_0101(Tabelltype.SJO, 0L, Trygdeavgiftsplikt.NORMAL, MaanederTrekk.TREKK_12_MAANEDER),
 
     TABELL_7150(Tabelltype.SPESIAL, 0L, Trygdeavgiftsplikt.NORMAL, MaanederTrekk.TREKK_12_MAANEDER),
     TABELL_7160(Tabelltype.SPESIAL, 0L, Trygdeavgiftsplikt.INGEN, MaanederTrekk.TREKK_12_MAANEDER),
